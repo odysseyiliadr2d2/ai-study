@@ -33,3 +33,5 @@ create table public.study_progress (
 --  · study_check_profile(name, org): 길이·금지 문자 검사 (study_join, study_update_profile 에서 사용)
 --  · study_update_profile(name, org): 본인 이름·소속 변경 (상태·운영자 여부는 그대로)
 --  · study_save: 세션 1~24, 퀴즈 1~20문항, 0 ≤ 점수 ≤ 문항 수 검사
+
+-- 멤버 게시판(글 · 댓글 · 첨부파일)은 supabase/migrations/20261208_study_board.sql 에 있습니다.
