@@ -8,6 +8,7 @@
 
 ## v1.2 — 2026-11-12
 
+- 자료실에 멤버 게시판 추가: 승인 멤버만 글 · 첨부파일(5개, 10MB) · 댓글 등록 · 수정 · 삭제 (2026-12-08)
 - 24세션 모든 실습에 Python · Java 트랙 제공 (실습 탭에서 언어 전환). n8n(5·7) · 코딩 에이전트(13) · Next.js(14~16) 세션은 Python · Java 트랙을 새로 추가
 - Java 실습: JDK 21 + Maven Wrapper(폴더마다 포함), Spring Boot 4.1.2 · Spring AI 2.0.2 · Anthropic Java SDK 3.8.0 기준
 - 실습 환경 구성 페이지(`setup.html`)와 PDF · Markdown 가이드(`docs/SETUP.md`), 점검 스크립트(`labs/setup/`)

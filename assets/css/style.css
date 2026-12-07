@@ -505,3 +505,51 @@ footer { border-top: 1px solid var(--line); padding: var(--space-6) 0 var(--spac
   .tl-date { text-align: left; padding-right: 0; }
   .tl-card { margin-left: 0; padding: var(--space-4); }
 }
+
+/* ── 멤버 게시판 ── */
+.bd-tools { display: flex; gap: var(--space-2); align-items: center; justify-content: space-between; flex-wrap: wrap; margin-bottom: var(--space-4); }
+.bd-tools .btn { text-decoration: none; }
+.bd-search { display: flex; gap: 6px; flex: 1; max-width: 360px; }
+.bd-search input { flex: 1; min-width: 0; font: inherit; padding: 7px 10px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface-000); color: var(--ink); }
+.bd-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.bd-list li { margin: 0; border-bottom: 1px solid var(--line); }
+.bd-list a { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-4); padding: 12px 4px; color: var(--ink); text-decoration: none; }
+.bd-list a:hover .bd-t { text-decoration: underline; }
+.bd-t { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+.bd-c { color: var(--orange-ink); font-weight: 700; }
+.bd-clip { font-size: 13px; }
+.bd-m { flex: none; font-size: 13px; color: var(--ink-muted); }
+.bd-pages { display: flex; gap: 4px; justify-content: center; margin: var(--space-6) 0; flex-wrap: wrap; }
+.bd-pages a { min-width: 34px; padding: 6px 10px; text-align: center; border: 1px solid var(--line); border-radius: var(--radius-md); color: var(--ink); text-decoration: none; }
+.bd-pages a[aria-current] { background: var(--charcoal); color: var(--on-charcoal); border-color: var(--charcoal); }
+.bd-hero { padding-bottom: var(--space-2); }
+.bd-title { font-size: 28px; line-height: 1.35; margin: var(--space-2) 0; overflow-wrap: anywhere; }
+.bd-body { line-height: 1.75; overflow-wrap: anywhere; white-space: normal; }
+.bd-files ul, .bd-attach ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.bd-files li, .bd-attach li { margin: 0; }
+.bd-file { width: 100%; display: flex; justify-content: space-between; gap: var(--space-4); text-align: left; font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface-100); color: var(--ink); cursor: pointer; }
+.bd-file span, .bd-attach li span { min-width: 0; overflow-wrap: anywhere; }
+.bd-file small, .bd-attach li small { flex: none; color: var(--ink-muted); }
+.bd-file:hover { border-color: var(--orange); }
+.bd-attach li { display: flex; gap: var(--space-2); align-items: baseline; padding: 6px 0; border-bottom: 1px dashed var(--line); }
+.bd-attach li .bd-link { margin-left: auto; }
+.bd-pick { display: inline-block; margin-top: var(--space-2); font-size: 13px; }
+.bd-link { border: 0; background: none; padding: 0 4px; font: inherit; font-size: 13px; color: var(--ink-muted); text-decoration: underline; cursor: pointer; }
+.bd-link:hover { color: var(--ink); }
+.btn.danger { color: var(--danger); }
+.form.bd-form { max-width: none; }
+.form textarea, .bd-cform textarea { font: inherit; line-height: 1.6; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface-000); color: var(--ink); resize: vertical; width: 100%; box-sizing: border-box; }
+.form textarea:focus, .bd-cform textarea:focus, .bd-search input:focus { outline: 2px solid var(--orange); outline-offset: 1px; }
+.bd-clist { list-style: none; margin: 0 0 var(--space-4); padding: 0; }
+.bd-clist li { margin: 0; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.bd-ctext { margin-top: 4px; line-height: 1.65; overflow-wrap: anywhere; }
+.bd-cform .qbar { margin-top: var(--space-2); }
+.bd-recent .bd-list { border-top: 0; }
+@media (max-width: 760px) {
+  .bd-list a { flex-direction: column; gap: 2px; }
+  .bd-t { white-space: normal; }
+  .bd-search { max-width: none; }
+  .bd-title { font-size: 22px; }
+}
+.eyebrow a { color: inherit; text-decoration: none; }
+.form label.bd-pick { display: inline-block; width: auto; font-size: 13px; }
